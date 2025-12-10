@@ -3,3 +3,4 @@
 bin/
 cache.json
 settings.json
+.idea/
